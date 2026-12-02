@@ -74,7 +74,7 @@ Whenever you first install the integration or update to a new version, clear you
 
 * **Presentation-Layer Only:** Intercepts `hass.entities` and `hass.states` in the browser and Companion App; underlying `entity_id` strings, the SQLite history, and automations remain untouched.
 * **Primary-Entity Guard:** Primary or standalone entities whose name *is* the device itself (where the entity has no separate sub-name) retain their device name to prevent generic labels like `Switch` or `Light`.
-* **Custom Entity Names Preserved:** Entities you have explicitly renamed in the GUI keep their custom names as-is-unless the custom name literally starts with the device name, in which case that redundant prefix is still stripped.
+* **Custom Entity Names Preserved:** Entities you have explicitly renamed in the GUI keep their custom names as-is, unless the custom name literally starts with the device name, in which case that redundant prefix is still stripped.
 * **Github tracking Indices:** This reverses the HA github issue that was marked as resolved and was incorporated into `the 2026.11.0` release in [`frontend#54727`] (https://github.com/home-assistant/frontend/pull/54727). (See also the curt **we-intended-to-do-this-to-your-dashboard-names** response closing `frontend#55664`).
 
 ---
